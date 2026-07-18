@@ -112,11 +112,44 @@ This project supports the following United Nations Sustainable Development Goals
 
 ---
 
-## 📄 Report
+## 📄 Final Report
 
-**File:** `SOCIAL_INTERNSHIP_FINAL_REPORT.pdf`
+The complete Social Internship Final Report is available in the **Final Report** folder.
 
-This report presents the complete documentation of my social internship activities, observations, survey analysis, intervention programs, and recommendations for sustainable farming practices.
+📄 **Report:** [`Final Report/SOCIAL_INTERNSHIP_FINAL_REPORT.pdf`](Final%20Report/SOCIAL_INTERNSHIP_FINAL_REPORT.pdf)
+
+---
+
+## 🎥 Project Presentation
+
+The complete presentation of the **Social Internship on Sustainable Farming** is available on YouTube.
+
+<p align="center">
+  <a href="https://youtu.be/mlJ-GzuUz2o">
+    <img src="https://img.youtube.com/vi/mlJ-GzuUz2o/maxresdefault.jpg" width="800" alt="Project Presentation">
+  </a>
+</p>
+
+<p align="center">
+<b>▶️ Click the image above to watch the complete presentation.</b>
+</p>
+
+### 📺 Presentation Video
+
+🔗 https://youtu.be/mlJ-GzuUz2o
+
+The presentation demonstrates:
+
+- Project Overview
+- Problem Statement
+- Objectives
+- Field Survey Activities
+- Stakeholder Interactions
+- Survey Analysis
+- Awareness Campaign
+- Key Findings
+- Recommendations
+- Learning Outcomes
 
 ---
 
